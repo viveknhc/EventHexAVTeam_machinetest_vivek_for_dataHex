@@ -68,8 +68,8 @@ npm --version
 
 1. **Clone the repository** (if not already done):
    ```bash
-   git clone <repository-url>
-   cd "untitled folder/EventHexAVTeam"
+   git clone https://github.com/viveknhc/EventHexAVTeam_machinetest_vivek_for_dataHex.git
+
    ```
 
 2. **Install dependencies**:
