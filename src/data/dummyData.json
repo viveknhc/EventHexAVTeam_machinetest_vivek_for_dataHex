@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "avCode": "AV1234",
+    "sessions": [
+      {
+        "session": "AI Fundamentals Workshop",
+        "eventName": "Auditorium 01",
+        "status": "Pending",
+        "date": "23 Jun 2024",
+        "time": "9:30 AM"
+      },
+      {
+        "session": "Deep Learning Essentials",
+        "eventName": "Auditorium 02",
+        "status": "Processed",
+        "date": "24 Jun 2024",
+        "time": "11:00 AM"
+      },
+      {
+        "session": "Machine Vision Conference",
+        "eventName": "Auditorium 03",
+        "status": "Pending",
+        "date": "25 Jun 2024",
+        "time": "2:30 PM"
+      },
+      {
+        "session": "Natural Language Processing Basics",
+        "eventName": "Hall A",
+        "status": "Processed",
+        "date": "26 Jun 2024",
+        "time": "4:00 PM"
+      },
+      {
+        "session": "AI Ethics & Responsibility",
+        "eventName": "Hall B",
+        "status": "Pending",
+        "date": "27 Jun 2024",
+        "time": "6:30 PM"
+      },
+      {
+        "session": "AI in Business Strategy",
+        "eventName": "Auditorium 04",
+        "status": "Processed",
+        "date": "28 Jun 2024",
+        "time": "10:00 AM"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "avCode": "AV5678",
+    "sessions": [
+      {
+        "session": "Web Development Fundamentals ",
+        "eventName": "Auditorium 03",
+        "status": "Pending",
+        "date": "25 Jun 2024",
+        "time": "10:00 AM"
+      },
+      {
+        "session": "Advanced React Workshop",
+        "eventName": "Auditorium 05",
+        "status": "Pending",
+        "date": "26 Jun 2024",
+        "time": "1:00 PM"
+      },
+      {
+        "session": "UI/UX Design Principles",
+        "eventName": "Hall C",
+        "status": "Processed",
+        "date": "27 Jun 2024",
+        "time": "3:30 PM"
+      },
+      {
+        "session": "Frontend Optimization Techniques",
+        "eventName": "Hall D",
+        "status": "Pending",
+        "date": "28 Jun 2024",
+        "time": "9:00 AM"
+      },
+      {
+        "session": "JavaScript Deep Dive",
+        "eventName": "Auditorium 06",
+        "status": "Processed",
+        "date": "29 Jun 2024",
+        "time": "11:30 AM"
+      },
+      {
+        "session": "Modern Web Tools Overview",
+        "eventName": "Auditorium 07",
+        "status": "Pending",
+        "date": "30 Jun 2024",
+        "time": "5:00 PM"
+      }
+    ]
+  }
+]
